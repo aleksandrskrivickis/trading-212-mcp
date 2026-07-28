@@ -192,10 +192,10 @@ export class Trading212Client {
   }
 
   /**
-   * Strips long alphanumeric tokens from error messages to avoid leaking keys.
+   * Strips long token-like substrings from error messages to avoid leaking keys.
    */
   private sanitizeErrorMessage(message: string): string {
-    return message.replace(/[a-zA-Z0-9]{25,}/g, '[REDACTED]');
+    return message.replace(/[a-zA-Z0-9_-]{25,}/g, '[REDACTED]');
   }
 
   private auditLog(operation: string, details: Record<string, unknown>): void {
