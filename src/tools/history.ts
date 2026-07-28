@@ -12,11 +12,11 @@ import { errorMessage } from './shared.js';
  */
 const paginationProperties = {
   cursor: {
-    type: 'string',
+    oneOf: [{ type: 'string' }, { type: 'number' }],
     description:
       'Pagination cursor taken from the `cursor` parameter of a previous ' +
-      "response's nextPagePath",
-  },
+      "response's nextPagePath (may be a string UUID or a numeric cursor)",
+  }
   limit: {
     type: 'number',
     description: 'Items per page. Default 20, maximum 50.',
