@@ -157,7 +157,8 @@ export const executeCancelOrder = async (orderId: number): Promise<string> => {
     await client.cancelOrder(orderId);
     return JSON.stringify({
       success: true,
-      message: `Order ${orderId} cancelled successfully`,
+      message:
+        `Cancellation request submitted for order ${orderId}. Cancellation is not guaranteed if the order is already filling.`,
     });
   } catch (error) {
     const msg = `Failed to cancel order ${orderId}: ${errorMessage(error)}`;
