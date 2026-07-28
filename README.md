@@ -3,7 +3,7 @@
 [![TypeScript](https://img.shields.io/badge/TypeScript-5.0-blue)](https://www.typescriptlang.org/)
 [![Node](https://img.shields.io/badge/Node-20.0-green)](https://nodejs.org/)
 [![MCP](https://img.shields.io/badge/MCP-0.5.0-orange)](https://modelcontextprotocol.io/)
-[![Tests](https://img.shields.io/badge/Tests-90%20Passing-brightgreen)](#testing)
+[![Tests](https://img.shields.io/badge/Tests-Passing-brightgreen)](#testing)
 
 A Model Context Protocol (MCP) server that gives AI assistants like Claude
 access to a Trading 212 investment account. Query positions, balances, orders,
