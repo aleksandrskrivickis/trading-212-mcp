@@ -1,0 +1,44 @@
+[
+  {
+    "instrument": {
+      "ticker": "CALM_US_EQ",
+      "name": "Cal-Maine Foods",
+      "isin": "US1280302027",
+      "currency": "USD"
+    },
+    "createdAt": "2026-01-13T16:30:02.000+02:00",
+    "quantity": 20.22241867,
+    "quantityAvailableForTrading": 20.22241867,
+    "quantityInPies": 18.73136547,
+    "averagePricePaid": 73.37852663,
+    "currentPrice": 83.44,
+    "walletImpact": {
+      "currency": "GBP",
+      "currentValue": 1268.44,
+      "totalCost": 1145.59,
+      "unrealizedProfitLoss": 122.85,
+      "fxImpact": -15.19
+    }
+  },
+  {
+    "instrument": {
+      "ticker": "DASTY_US_EQ",
+      "name": "Dassault Systemes",
+      "isin": "US2376772029",
+      "currency": "USD"
+    },
+    "createdAt": "2025-06-09T22:18:31.000+03:00",
+    "quantity": 53.37013993,
+    "quantityAvailableForTrading": 53.37013993,
+    "quantityInPies": 0,
+    "averagePricePaid": 32.88186994,
+    "currentPrice": 21.1,
+    "walletImpact": {
+      "currency": "GBP",
+      "currentValue": 846.7,
+      "totalCost": 1326.29,
+      "unrealizedProfitLoss": -479.59,
+      "fxImpact": -19.02
+    }
+  }
+]

@@ -1,0 +1,901 @@
+{
+  "items": [
+    {
+      "order": {
+        "id": 46365706276,
+        "strategy": "VALUE",
+        "type": "MARKET",
+        "ticker": "3MSFl_EQ",
+        "status": "FILLED",
+        "value": 31370.44,
+        "filledValue": 31370.44,
+        "currency": "GBP",
+        "extendedHours": false,
+        "initiatedFrom": "IOS",
+        "side": "BUY",
+        "createdAt": "2026-02-10T03:18:40.000Z",
+        "instrument": {
+          "ticker": "3MSFl_EQ",
+          "name": "Leverage Shares 3x Microsoft",
+          "isin": "IE00BK5BZV36",
+          "currency": "GBX"
+        }
+      },
+      "fill": {
+        "id": 46365725015,
+        "quantity": 1082.85950983,
+        "price": 2897,
+        "type": "TRADE",
+        "tradingMethod": "OTC",
+        "filledAt": "2026-02-10T08:00:36.000Z",
+        "walletImpact": {
+          "currency": "GBP",
+          "netValue": 31370.44,
+          "fxRate": 100,
+          "taxes": []
+        }
+      }
+    },
+    {
+      "order": {
+        "id": 52525777232,
+        "strategy": "QUANTITY",
+        "type": "LIMIT",
+        "ticker": "SPCX_US_EQ",
+        "quantity": -17.0592135,
+        "filledQuantity": 0,
+        "limitPrice": 300,
+        "status": "CANCELLED",
+        "currency": "GBP",
+        "extendedHours": true,
+        "initiatedFrom": "IOS",
+        "side": "SELL",
+        "timeInForce": "GOOD_TILL_CANCEL",
+        "createdAt": "2026-06-16T14:19:25.000+03:00",
+        "instrument": {
+          "ticker": "SPCX_US_EQ",
+          "name": "SpaceX",
+          "isin": "US84615Q1031",
+          "currency": "USD"
+        }
+      }
+    },
+    {
+      "order": {
+        "id": 45665727340,
+        "strategy": "VALUE",
+        "type": "MARKET",
+        "ticker": "LVLU_US_EQ",
+        "status": "FILLED",
+        "value": -390.48,
+        "filledValue": -390.48,
+        "currency": "GBP",
+        "extendedHours": false,
+        "initiatedFrom": "AUTOINVEST",
+        "side": "SELL",
+        "createdAt": "2026-01-26T21:36:12.000Z",
+        "instrument": {
+          "ticker": "LVLU_US_EQ",
+          "name": "Lulu's Fashion Lounge",
+          "isin": "US55003A2078",
+          "currency": "USD"
+        }
+      },
+      "fill": {
+        "id": 45706617099,
+        "quantity": -23.90704203,
+        "price": 22.51,
+        "type": "TRADE",
+        "tradingMethod": "OTC",
+        "filledAt": "2026-01-27T14:35:06.000Z",
+        "walletImpact": {
+          "currency": "GBP",
+          "netValue": 390.48,
+          "realisedProfitLoss": 187.9,
+          "fxRate": 1.37608999,
+          "taxes": [
+            {
+              "name": "CURRENCY_CONVERSION_FEE",
+              "quantity": -0.59,
+              "currency": "GBP",
+              "chargedAt": "2026-01-27T14:37:13.511Z"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "order": {
+        "id": 45665727339,
+        "strategy": "VALUE",
+        "type": "MARKET",
+        "ticker": "BNCDY_US_EQ",
+        "status": "FILLED",
+        "value": -792.21,
+        "filledValue": -792.21,
+        "currency": "GBP",
+        "extendedHours": false,
+        "initiatedFrom": "AUTOINVEST",
+        "side": "SELL",
+        "createdAt": "2026-01-26T21:36:12.000Z",
+        "instrument": {
+          "ticker": "BNCDY_US_EQ",
+          "name": "Banca Mediolanum",
+          "isin": "US05970D1063",
+          "currency": "USD"
+        }
+      },
+      "fill": {
+        "id": 45706616117,
+        "quantity": -2.096636,
+        "price": 45.25,
+        "type": "TRADE",
+        "tradingMethod": "OTC",
+        "filledAt": "2026-01-27T14:34:03.000Z",
+        "walletImpact": {
+          "currency": "GBP",
+          "netValue": 68.93,
+          "realisedProfitLoss": 5.12,
+          "fxRate": 1.37437025,
+          "taxes": [
+            {
+              "name": "CURRENCY_CONVERSION_FEE",
+              "quantity": -0.1,
+              "currency": "GBP",
+              "chargedAt": "2026-01-27T14:36:56.244Z"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "order": {
+        "id": 45665727313,
+        "strategy": "VALUE",
+        "type": "MARKET",
+        "ticker": "HUM_US_EQ",
+        "status": "FILLED",
+        "value": -320.22,
+        "filledValue": -320.22,
+        "currency": "GBP",
+        "extendedHours": false,
+        "initiatedFrom": "AUTOINVEST",
+        "side": "SELL",
+        "createdAt": "2026-01-26T21:36:12.000Z",
+        "instrument": {
+          "ticker": "HUM_US_EQ",
+          "name": "Humana",
+          "isin": "US4448591028",
+          "currency": "USD"
+        }
+      },
+      "fill": {
+        "id": 45706615377,
+        "quantity": -2.013102,
+        "price": 219.11,
+        "type": "TRADE",
+        "tradingMethod": "OTC",
+        "filledAt": "2026-01-27T14:33:15.000Z",
+        "walletImpact": {
+          "currency": "GBP",
+          "netValue": 320.22,
+          "realisedProfitLoss": -91.96,
+          "fxRate": 1.37539999,
+          "taxes": [
+            {
+              "name": "CURRENCY_CONVERSION_FEE",
+              "quantity": -0.48,
+              "currency": "GBP",
+              "chargedAt": "2026-01-27T14:36:52.257Z"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "order": {
+        "id": 45665727299,
+        "strategy": "VALUE",
+        "type": "MARKET",
+        "ticker": "PFE_US_EQ",
+        "status": "FILLED",
+        "value": -662.43,
+        "filledValue": -662.43,
+        "currency": "GBP",
+        "extendedHours": false,
+        "initiatedFrom": "AUTOINVEST",
+        "side": "SELL",
+        "createdAt": "2026-01-26T21:36:12.000Z",
+        "instrument": {
+          "ticker": "PFE_US_EQ",
+          "name": "Pfizer",
+          "isin": "US7170811035",
+          "currency": "USD"
+        }
+      },
+      "fill": {
+        "id": 45706615288,
+        "quantity": -34.97639747,
+        "price": 26.09,
+        "type": "TRADE",
+        "tradingMethod": "OTC",
+        "filledAt": "2026-01-27T14:33:09.000Z",
+        "walletImpact": {
+          "currency": "GBP",
+          "netValue": 662.43,
+          "realisedProfitLoss": 8.78,
+          "fxRate": 1.37549999,
+          "taxes": [
+            {
+              "name": "CURRENCY_CONVERSION_FEE",
+              "quantity": -0.99,
+              "currency": "GBP",
+              "chargedAt": "2026-01-27T14:36:51.883Z"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "order": {
+        "id": 45665727320,
+        "strategy": "VALUE",
+        "type": "MARKET",
+        "ticker": "CBOE_US_EQ",
+        "status": "FILLED",
+        "value": -643.02,
+        "filledValue": -643.02,
+        "currency": "GBP",
+        "extendedHours": false,
+        "initiatedFrom": "AUTOINVEST",
+        "side": "SELL",
+        "createdAt": "2026-01-26T21:36:12.000Z",
+        "instrument": {
+          "ticker": "CBOE_US_EQ",
+          "name": "Cboe Global Markets",
+          "isin": "US12503M1080",
+          "currency": "USD"
+        }
+      },
+      "fill": {
+        "id": 45706612488,
+        "quantity": -3.33392726,
+        "price": 265.55,
+        "type": "TRADE",
+        "tradingMethod": "OTC",
+        "filledAt": "2026-01-27T14:31:30.000Z",
+        "walletImpact": {
+          "currency": "GBP",
+          "netValue": 643.02,
+          "realisedProfitLoss": 41.41,
+          "fxRate": 1.37476999,
+          "taxes": [
+            {
+              "name": "CURRENCY_CONVERSION_FEE",
+              "quantity": -0.96,
+              "currency": "GBP",
+              "chargedAt": "2026-01-27T14:36:39.464Z"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "order": {
+        "id": 45665727306,
+        "strategy": "VALUE",
+        "type": "MARKET",
+        "ticker": "CVS_US_EQ",
+        "status": "FILLED",
+        "value": -541.94,
+        "filledValue": -541.94,
+        "currency": "GBP",
+        "extendedHours": false,
+        "initiatedFrom": "AUTOINVEST",
+        "side": "SELL",
+        "createdAt": "2026-01-26T21:36:12.000Z",
+        "instrument": {
+          "ticker": "CVS_US_EQ",
+          "name": "CVS Health",
+          "isin": "US1266501006",
+          "currency": "USD"
+        }
+      },
+      "fill": {
+        "id": 45706611540,
+        "quantity": -9.8716157,
+        "price": 75.58,
+        "type": "TRADE",
+        "tradingMethod": "OTC",
+        "filledAt": "2026-01-27T14:31:05.000Z",
+        "walletImpact": {
+          "currency": "GBP",
+          "netValue": 541.94,
+          "realisedProfitLoss": -48.44,
+          "fxRate": 1.37465999,
+          "taxes": [
+            {
+              "name": "CURRENCY_CONVERSION_FEE",
+              "quantity": -0.81,
+              "currency": "GBP",
+              "chargedAt": "2026-01-27T14:36:33.094Z"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "order": {
+        "id": 45665727336,
+        "strategy": "VALUE",
+        "type": "MARKET",
+        "ticker": "KIGRY_US_EQ",
+        "status": "FILLED",
+        "value": -633.82,
+        "filledValue": -633.82,
+        "currency": "GBP",
+        "extendedHours": false,
+        "initiatedFrom": "AUTOINVEST",
+        "side": "SELL",
+        "createdAt": "2026-01-26T21:36:12.000Z",
+        "instrument": {
+          "ticker": "KIGRY_US_EQ",
+          "name": "KION Group",
+          "isin": "US4972161016",
+          "currency": "USD"
+        }
+      },
+      "fill": {
+        "id": 45706609602,
+        "quantity": -4.845467,
+        "price": 18.62,
+        "type": "TRADE",
+        "tradingMethod": "OTC",
+        "filledAt": "2026-01-27T14:30:28.000Z",
+        "walletImpact": {
+          "currency": "GBP",
+          "netValue": 65.56,
+          "realisedProfitLoss": 6.72,
+          "fxRate": 1.37408765,
+          "taxes": [
+            {
+              "name": "CURRENCY_CONVERSION_FEE",
+              "quantity": -0.1,
+              "currency": "GBP",
+              "chargedAt": "2026-01-27T14:36:22.154Z"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "order": {
+        "id": 45665727296,
+        "strategy": "VALUE",
+        "type": "MARKET",
+        "ticker": "T_US_EQ",
+        "status": "FILLED",
+        "value": -624.8,
+        "filledValue": -624.8,
+        "currency": "GBP",
+        "extendedHours": false,
+        "initiatedFrom": "AUTOINVEST",
+        "side": "SELL",
+        "createdAt": "2026-01-26T21:36:12.000Z",
+        "instrument": {
+          "ticker": "T_US_EQ",
+          "name": "AT&T",
+          "isin": "US00206R1023",
+          "currency": "USD"
+        }
+      },
+      "fill": {
+        "id": 45706609464,
+        "quantity": -36.64698166,
+        "price": 23.47,
+        "type": "TRADE",
+        "tradingMethod": "OTC",
+        "filledAt": "2026-01-27T14:30:26.000Z",
+        "walletImpact": {
+          "currency": "GBP",
+          "netValue": 624.8,
+          "realisedProfitLoss": -13.47,
+          "fxRate": 1.37453999,
+          "taxes": [
+            {
+              "name": "CURRENCY_CONVERSION_FEE",
+              "quantity": -0.94,
+              "currency": "GBP",
+              "chargedAt": "2026-01-27T14:36:21.194Z"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "order": {
+        "id": 45665727298,
+        "strategy": "VALUE",
+        "type": "MARKET",
+        "ticker": "SO_US_EQ",
+        "status": "FILLED",
+        "value": -637.73,
+        "filledValue": -637.73,
+        "currency": "GBP",
+        "extendedHours": false,
+        "initiatedFrom": "AUTOINVEST",
+        "side": "SELL",
+        "createdAt": "2026-01-26T21:36:12.000Z",
+        "instrument": {
+          "ticker": "SO_US_EQ",
+          "name": "Southern",
+          "isin": "US8425871071",
+          "currency": "USD"
+        }
+      },
+      "fill": {
+        "id": 45706608101,
+        "quantity": -1.41160995,
+        "price": 88.03,
+        "type": "TRADE",
+        "tradingMethod": "OTC",
+        "filledAt": "2026-01-27T14:30:15.000Z",
+        "walletImpact": {
+          "currency": "GBP",
+          "netValue": 90.27,
+          "realisedProfitLoss": -0.94,
+          "fxRate": 1.37444999,
+          "taxes": [
+            {
+              "name": "CURRENCY_CONVERSION_FEE",
+              "quantity": -0.14,
+              "currency": "GBP",
+              "chargedAt": "2026-01-27T14:36:15.018Z"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "order": {
+        "id": 45665727298,
+        "strategy": "VALUE",
+        "type": "MARKET",
+        "ticker": "SO_US_EQ",
+        "status": "FILLED",
+        "value": -637.73,
+        "filledValue": -637.73,
+        "currency": "GBP",
+        "extendedHours": false,
+        "initiatedFrom": "AUTOINVEST",
+        "side": "SELL",
+        "createdAt": "2026-01-26T21:36:12.000Z",
+        "instrument": {
+          "ticker": "SO_US_EQ",
+          "name": "Southern",
+          "isin": "US8425871071",
+          "currency": "USD"
+        }
+      },
+      "fill": {
+        "id": 45706607942,
+        "quantity": -0.905,
+        "price": 88.03,
+        "type": "TRADE",
+        "tradingMethod": "OTC",
+        "filledAt": "2026-01-27T14:30:14.000Z",
+        "walletImpact": {
+          "currency": "GBP",
+          "netValue": 57.87,
+          "realisedProfitLoss": -0.61,
+          "fxRate": 1.37451949,
+          "taxes": [
+            {
+              "name": "CURRENCY_CONVERSION_FEE",
+              "quantity": -0.09,
+              "currency": "GBP",
+              "chargedAt": "2026-01-27T14:34:54.757Z"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "order": {
+        "id": 45665727312,
+        "strategy": "VALUE",
+        "type": "MARKET",
+        "ticker": "IFF_US_EQ",
+        "status": "FILLED",
+        "value": -724.45,
+        "filledValue": -724.45,
+        "currency": "GBP",
+        "extendedHours": false,
+        "initiatedFrom": "AUTOINVEST",
+        "side": "SELL",
+        "createdAt": "2026-01-26T21:36:12.000Z",
+        "instrument": {
+          "ticker": "IFF_US_EQ",
+          "name": "International Flavors & Fragrances",
+          "isin": "US4595061015",
+          "currency": "USD"
+        }
+      },
+      "fill": {
+        "id": 45706606967,
+        "quantity": -1.569577,
+        "price": 73.89,
+        "type": "TRADE",
+        "tradingMethod": "OTC",
+        "filledAt": "2026-01-27T14:30:09.000Z",
+        "walletImpact": {
+          "currency": "GBP",
+          "netValue": 84.27,
+          "realisedProfitLoss": 3.29,
+          "fxRate": 1.37412375,
+          "taxes": [
+            {
+              "name": "CURRENCY_CONVERSION_FEE",
+              "quantity": -0.13,
+              "currency": "GBP",
+              "chargedAt": "2026-01-27T14:34:50.198Z"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "order": {
+        "id": 45665727335,
+        "strategy": "VALUE",
+        "type": "MARKET",
+        "ticker": "EVTC_US_EQ",
+        "status": "FILLED",
+        "value": -616.77,
+        "filledValue": -616.77,
+        "currency": "GBP",
+        "extendedHours": false,
+        "initiatedFrom": "AUTOINVEST",
+        "side": "SELL",
+        "createdAt": "2026-01-26T21:36:12.000Z",
+        "instrument": {
+          "ticker": "EVTC_US_EQ",
+          "name": "EVERTEC",
+          "isin": "PR30040P1032",
+          "currency": "USD"
+        }
+      },
+      "fill": {
+        "id": 45706606732,
+        "quantity": -3.039705,
+        "price": 29.22,
+        "type": "TRADE",
+        "tradingMethod": "OTC",
+        "filledAt": "2026-01-27T14:30:08.000Z",
+        "walletImpact": {
+          "currency": "GBP",
+          "netValue": 64.54,
+          "realisedProfitLoss": -3.1,
+          "fxRate": 1.37407456,
+          "taxes": [
+            {
+              "name": "CURRENCY_CONVERSION_FEE",
+              "quantity": -0.1,
+              "currency": "GBP",
+              "chargedAt": "2026-01-27T14:34:48.847Z"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "order": {
+        "id": 45665727342,
+        "strategy": "VALUE",
+        "type": "MARKET",
+        "ticker": "LIFZF_US_EQ",
+        "status": "FILLED",
+        "value": -655.56,
+        "filledValue": -655.56,
+        "currency": "GBP",
+        "extendedHours": false,
+        "initiatedFrom": "AUTOINVEST",
+        "side": "SELL",
+        "createdAt": "2026-01-26T21:36:12.000Z",
+        "instrument": {
+          "ticker": "LIFZF_US_EQ",
+          "name": "Labrador Iron Ore Royalty",
+          "isin": "CA5054401073",
+          "currency": "USD"
+        }
+      },
+      "fill": {
+        "id": 45706606495,
+        "quantity": -5.547822,
+        "price": 21.4,
+        "type": "TRADE",
+        "tradingMethod": "OTC",
+        "filledAt": "2026-01-27T14:30:06.000Z",
+        "walletImpact": {
+          "currency": "GBP",
+          "netValue": 86.27,
+          "realisedProfitLoss": -0.5,
+          "fxRate": 1.37411331,
+          "taxes": [
+            {
+              "name": "CURRENCY_CONVERSION_FEE",
+              "quantity": -0.13,
+              "currency": "GBP",
+              "chargedAt": "2026-01-27T14:34:47.197Z"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "order": {
+        "id": 45665727319,
+        "strategy": "VALUE",
+        "type": "MARKET",
+        "ticker": "TSRYY_US_EQ",
+        "status": "FILLED",
+        "value": -567.24,
+        "filledValue": -567.23,
+        "currency": "GBP",
+        "extendedHours": false,
+        "initiatedFrom": "AUTOINVEST",
+        "side": "SELL",
+        "createdAt": "2026-01-26T21:36:12.000Z",
+        "instrument": {
+          "ticker": "TSRYY_US_EQ",
+          "name": "Treasury Wine Estates",
+          "isin": "US89465J1097",
+          "currency": "USD"
+        }
+      },
+      "fill": {
+        "id": 45706603479,
+        "quantity": -23.72168,
+        "price": 3.67,
+        "type": "TRADE",
+        "tradingMethod": "OTC",
+        "filledAt": "2026-01-27T14:30:03.000Z",
+        "walletImpact": {
+          "currency": "GBP",
+          "netValue": 63.25,
+          "realisedProfitLoss": -8.43,
+          "fxRate": 1.37424728,
+          "taxes": [
+            {
+              "name": "CURRENCY_CONVERSION_FEE",
+              "quantity": -0.1,
+              "currency": "GBP",
+              "chargedAt": "2026-01-27T14:34:31.491Z"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "order": {
+        "id": 45665727341,
+        "strategy": "VALUE",
+        "type": "MARKET",
+        "ticker": "SWRAY_US_EQ",
+        "status": "FILLED",
+        "value": -65.5,
+        "filledValue": -65.5,
+        "currency": "GBP",
+        "extendedHours": false,
+        "initiatedFrom": "AUTOINVEST",
+        "side": "SELL",
+        "createdAt": "2026-01-26T21:36:12.000Z",
+        "instrument": {
+          "ticker": "SWRAY_US_EQ",
+          "name": "Swire Pacific",
+          "isin": "US8707943028",
+          "currency": "USD"
+        }
+      },
+      "fill": {
+        "id": 45706603474,
+        "quantity": -9.39105,
+        "price": 9.6,
+        "type": "TRADE",
+        "tradingMethod": "OTC",
+        "filledAt": "2026-01-27T14:30:03.000Z",
+        "walletImpact": {
+          "currency": "GBP",
+          "netValue": 65.5,
+          "realisedProfitLoss": 6.75,
+          "fxRate": 1.3743,
+          "taxes": [
+            {
+              "name": "CURRENCY_CONVERSION_FEE",
+              "quantity": -0.1,
+              "currency": "GBP",
+              "chargedAt": "2026-01-27T14:34:31.469Z"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "order": {
+        "id": 45665727330,
+        "strategy": "VALUE",
+        "type": "MARKET",
+        "ticker": "SWDBY_US_EQ",
+        "status": "FILLED",
+        "value": -573.66,
+        "filledValue": -573.66,
+        "currency": "GBP",
+        "extendedHours": false,
+        "initiatedFrom": "AUTOINVEST",
+        "side": "SELL",
+        "createdAt": "2026-01-26T21:36:12.000Z",
+        "instrument": {
+          "ticker": "SWDBY_US_EQ",
+          "name": "Swedbank",
+          "isin": "US8701951043",
+          "currency": "USD"
+        }
+      },
+      "fill": {
+        "id": 45706603468,
+        "quantity": -1.971525,
+        "price": 39.53,
+        "type": "TRADE",
+        "tradingMethod": "OTC",
+        "filledAt": "2026-01-27T14:30:03.000Z",
+        "walletImpact": {
+          "currency": "GBP",
+          "netValue": 56.63,
+          "realisedProfitLoss": 11.67,
+          "fxRate": 1.37401945,
+          "taxes": [
+            {
+              "name": "CURRENCY_CONVERSION_FEE",
+              "quantity": -0.09,
+              "currency": "GBP",
+              "chargedAt": "2026-01-27T14:34:31.449Z"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "order": {
+        "id": 45665727316,
+        "strategy": "VALUE",
+        "type": "MARKET",
+        "ticker": "GDOT_US_EQ",
+        "status": "FILLED",
+        "value": -631.31,
+        "filledValue": -631.31,
+        "currency": "GBP",
+        "extendedHours": false,
+        "initiatedFrom": "AUTOINVEST",
+        "side": "SELL",
+        "createdAt": "2026-01-26T21:36:12.000Z",
+        "instrument": {
+          "ticker": "GDOT_US_EQ",
+          "name": "Green Dot",
+          "isin": "US39304D1028",
+          "currency": "USD"
+        }
+      },
+      "fill": {
+        "id": 45706603465,
+        "quantity": -7.420313,
+        "price": 12.12,
+        "type": "TRADE",
+        "tradingMethod": "OTC",
+        "filledAt": "2026-01-27T14:30:03.000Z",
+        "walletImpact": {
+          "currency": "GBP",
+          "netValue": 65.35,
+          "realisedProfitLoss": -3.36,
+          "fxRate": 1.37409004,
+          "taxes": [
+            {
+              "name": "CURRENCY_CONVERSION_FEE",
+              "quantity": -0.1,
+              "currency": "GBP",
+              "chargedAt": "2026-01-27T14:34:31.427Z"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "order": {
+        "id": 45665727333,
+        "strategy": "VALUE",
+        "type": "MARKET",
+        "ticker": "TTNDY_US_EQ",
+        "status": "FILLED",
+        "value": -659.32,
+        "filledValue": -659.32,
+        "currency": "GBP",
+        "extendedHours": false,
+        "initiatedFrom": "AUTOINVEST",
+        "side": "SELL",
+        "createdAt": "2026-01-26T21:36:12.000Z",
+        "instrument": {
+          "ticker": "TTNDY_US_EQ",
+          "name": "Techtronic Industries",
+          "isin": "US87873R1014",
+          "currency": "USD"
+        }
+      },
+      "fill": {
+        "id": 45706603036,
+        "quantity": -1.685693,
+        "price": 66.3,
+        "type": "TRADE",
+        "tradingMethod": "OTC",
+        "filledAt": "2026-01-27T14:30:03.000Z",
+        "walletImpact": {
+          "currency": "GBP",
+          "netValue": 81.21,
+          "realisedProfitLoss": 6.55,
+          "fxRate": 1.37417245,
+          "taxes": [
+            {
+              "name": "CURRENCY_CONVERSION_FEE",
+              "quantity": -0.12,
+              "currency": "GBP",
+              "chargedAt": "2026-01-27T14:34:31.404Z"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "order": {
+        "id": 45665727329,
+        "strategy": "VALUE",
+        "type": "MARKET",
+        "ticker": "NPSCY_US_EQ",
+        "status": "FILLED",
+        "value": -643.18,
+        "filledValue": -643.18,
+        "currency": "GBP",
+        "extendedHours": false,
+        "initiatedFrom": "AUTOINVEST",
+        "side": "SELL",
+        "createdAt": "2026-01-26T21:36:12.000Z",
+        "instrument": {
+          "ticker": "NPSCY_US_EQ",
+          "name": "Nippon Steel",
+          "isin": "US65461T1016",
+          "currency": "USD"
+        }
+      },
+      "fill": {
+        "id": 45706603033,
+        "quantity": -23.69619,
+        "price": 4.21,
+        "type": "TRADE",
+        "tradingMethod": "OTC",
+        "filledAt": "2026-01-27T14:30:03.000Z",
+        "walletImpact": {
+          "currency": "GBP",
+          "netValue": 72.49,
+          "realisedProfitLoss": -0.22,
+          "fxRate": 1.3741179,
+          "taxes": [
+            {
+              "name": "CURRENCY_CONVERSION_FEE",
+              "quantity": -0.11,
+              "currency": "GBP",
+              "chargedAt": "2026-01-27T14:34:31.382Z"
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "nextPagePath": "/api/v0/equity/history/orders?cursor=1769524203000&limit=20&instrumentCode"
+}

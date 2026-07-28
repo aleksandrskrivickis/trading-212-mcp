@@ -1,3 +1,16 @@
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+# SMB share tombstones left behind when files are deleted over a network mount
+.smbdelete*
+
+# Build output
+dist/
+
+# Scratch/iteration folders — never commit
+iterations/
+
 # Logs
 logs
 *.log

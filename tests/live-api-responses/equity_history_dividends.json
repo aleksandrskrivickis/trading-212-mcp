@@ -1,0 +1,345 @@
+{
+  "items": [
+    {
+      "ticker": "O_US_EQ",
+      "instrument": {
+        "ticker": "O_US_EQ",
+        "name": "Realty Income",
+        "isin": "US7561091049",
+        "currency": "USD"
+      },
+      "reference": "e1f8a2e8-bd3c-4d46-a20f-96391daa42e3",
+      "quantity": 25.34540394,
+      "amount": 4.27,
+      "currency": "GBP",
+      "grossAmountPerShare": 0.27,
+      "amountInEuro": 4.906185,
+      "paidOn": "2026-02-13T17:00:47.000+02:00",
+      "type": "DIVIDEND"
+    },
+    {
+      "ticker": "CALM_US_EQ",
+      "instrument": {
+        "ticker": "CALM_US_EQ",
+        "name": "Cal-Maine Foods",
+        "isin": "US1280302027",
+        "currency": "USD"
+      },
+      "reference": "3146f58a-96fb-4862-b1a4-19c895f93ad4",
+      "quantity": 18.73136547,
+      "amount": 8.45,
+      "currency": "GBP",
+      "grossAmountPerShare": 0.723,
+      "amountInEuro": 9.699599,
+      "paidOn": "2026-02-12T18:22:17.000+02:00",
+      "type": "DIVIDEND"
+    },
+    {
+      "ticker": "CMCSA_US_EQ",
+      "instrument": {
+        "ticker": "CMCSA_US_EQ",
+        "name": "Comcast",
+        "isin": "US20030N1019",
+        "currency": "USD"
+      },
+      "reference": "1b48ef61-3fbf-4217-880c-ad26f2b13016",
+      "quantity": 83.06124523,
+      "amount": 16.99,
+      "currency": "GBP",
+      "grossAmountPerShare": 0.33,
+      "amountInEuro": 19.708148,
+      "paidOn": "2026-02-04T12:18:52.000+02:00",
+      "type": "DIVIDEND"
+    },
+    {
+      "ticker": "CVS_US_EQ",
+      "instrument": {
+        "ticker": "CVS_US_EQ",
+        "name": "CVS Health",
+        "isin": "US1266501006",
+        "currency": "USD"
+      },
+      "reference": "c593170d-81d5-426a-850d-e3f7f22b55bd",
+      "quantity": 30.05298306,
+      "amount": 12.42,
+      "currency": "GBP",
+      "grossAmountPerShare": 0.665,
+      "amountInEuro": 14.360706,
+      "paidOn": "2026-02-02T17:14:57.000+02:00",
+      "type": "DIVIDEND"
+    },
+    {
+      "ticker": "LIFZF_US_EQ",
+      "instrument": {
+        "ticker": "LIFZF_US_EQ",
+        "name": "Labrador Iron Ore Royalty",
+        "isin": "CA5054401073",
+        "currency": "USD"
+      },
+      "reference": "07793a03-2ce2-450f-98d6-c8a5970f6f30",
+      "quantity": 218.94655457,
+      "amount": 34.7,
+      "currency": "GBP",
+      "grossAmountPerShare": 0.2576276177,
+      "amountInEuro": 39.933253,
+      "paidOn": "2026-01-28T14:47:39.000+02:00",
+      "type": "DIVIDEND"
+    },
+    {
+      "ticker": "CVE_US_EQ",
+      "instrument": {
+        "ticker": "CVE_US_EQ",
+        "name": "Cenovus Energy",
+        "isin": "CA15135U1093",
+        "currency": "USD"
+      },
+      "reference": "2d23d8b5-a2c4-47ac-8c7e-87f4db996fa3",
+      "quantity": 107.26998768,
+      "amount": 9.89,
+      "currency": "GBP",
+      "grossAmountPerShare": 0.1459608971,
+      "amountInEuro": 11.335114,
+      "paidOn": "2025-12-31T18:29:43.000+02:00",
+      "type": "DIVIDEND"
+    },
+    {
+      "ticker": "TKOMY_US_EQ",
+      "instrument": {
+        "ticker": "TKOMY_US_EQ",
+        "name": "Tokio Marine",
+        "isin": "US8890941086",
+        "currency": "USD"
+      },
+      "reference": "276ffb9a-1b3d-45d7-96ea-87708f78cadd",
+      "quantity": 84.87729487,
+      "amount": 36.34,
+      "currency": "GBP",
+      "grossAmountPerShare": 0.675928,
+      "amountInEuro": 41.434826,
+      "paidOn": "2025-12-19T16:36:46.000+02:00",
+      "type": "DIVIDEND"
+    },
+    {
+      "ticker": "NPNYY_US_EQ",
+      "instrument": {
+        "ticker": "NPNYY_US_EQ",
+        "name": "Nippon Yusen",
+        "isin": "US6546333047",
+        "currency": "USD"
+      },
+      "reference": "1a37414b-1f75-4529-b678-512dab2f601c",
+      "quantity": 486.94982677,
+      "amount": 45.54,
+      "currency": "GBP",
+      "grossAmountPerShare": 0.147595,
+      "amountInEuro": 51.844853,
+      "paidOn": "2025-12-15T18:12:22.000+02:00",
+      "type": "DIVIDEND"
+    },
+    {
+      "ticker": "CBOE_US_EQ",
+      "instrument": {
+        "ticker": "CBOE_US_EQ",
+        "name": "Cboe Global Markets",
+        "isin": "US12503M1080",
+        "currency": "USD"
+      },
+      "reference": "4a4e6c7f-3273-4e24-9f35-b79a5151e60b",
+      "quantity": 17.10496029,
+      "amount": 7.83,
+      "currency": "GBP",
+      "grossAmountPerShare": 0.72,
+      "amountInEuro": 8.914239,
+      "paidOn": "2025-12-15T17:30:57.000+02:00",
+      "type": "DIVIDEND"
+    },
+    {
+      "ticker": "TOELY_US_EQ",
+      "instrument": {
+        "ticker": "TOELY_US_EQ",
+        "name": "Tokyo Electron",
+        "isin": "US8891101029",
+        "currency": "USD"
+      },
+      "reference": "33515d9e-8dbc-4103-ab15-f402a9e4f9a7",
+      "quantity": 35.92362996,
+      "amount": 19.22,
+      "currency": "GBP",
+      "grossAmountPerShare": 0.845395,
+      "amountInEuro": 21.918121,
+      "paidOn": "2025-12-12T14:39:27.000+02:00",
+      "type": "DIVIDEND"
+    },
+    {
+      "ticker": "BNCDY_US_EQ",
+      "instrument": {
+        "ticker": "BNCDY_US_EQ",
+        "name": "Banca Mediolanum",
+        "isin": "US05970D1063",
+        "currency": "USD"
+      },
+      "reference": "cb666e56-b0ae-438d-9c24-fcc5d568d09f",
+      "quantity": 101.7802018,
+      "amount": 78.09,
+      "currency": "GBP",
+      "grossAmountPerShare": 1.38672,
+      "amountInEuro": 89.188634,
+      "paidOn": "2025-12-11T18:08:29.000+02:00",
+      "type": "DIVIDEND"
+    },
+    {
+      "ticker": "ATEYY_US_EQ",
+      "instrument": {
+        "ticker": "ATEYY_US_EQ",
+        "name": "Advantest",
+        "isin": "US00762U2006",
+        "currency": "USD"
+      },
+      "reference": "1ebe6394-0989-4756-81b2-4cddec09e0d3",
+      "quantity": 29.23591511,
+      "amount": 3.45,
+      "currency": "GBP",
+      "grossAmountPerShare": 0.185931,
+      "amountInEuro": 3.945066,
+      "paidOn": "2025-12-08T16:00:44.000+02:00",
+      "type": "DIVIDEND"
+    },
+    {
+      "ticker": "SNPHY_US_EQ",
+      "instrument": {
+        "ticker": "SNPHY_US_EQ",
+        "name": "Santen Pharmaceutical",
+        "isin": "US80287P1003",
+        "currency": "USD"
+      },
+      "reference": "d3bab99a-e965-4402-ab5a-37251bb0a672",
+      "quantity": 16,
+      "amount": 1.23,
+      "currency": "GBP",
+      "grossAmountPerShare": 0.121528,
+      "amountInEuro": 1.406518,
+      "paidOn": "2025-12-08T16:00:43.000+02:00",
+      "type": "DIVIDEND"
+    },
+    {
+      "ticker": "CCOEY_US_EQ",
+      "instrument": {
+        "ticker": "CCOEY_US_EQ",
+        "name": "Capcom",
+        "isin": "US13916V1070",
+        "currency": "USD"
+      },
+      "reference": "bc25a090-cd6e-4211-8205-0586b4edd8a9",
+      "quantity": 203.29427549,
+      "amount": 8.37,
+      "currency": "GBP",
+      "grossAmountPerShare": 0.064296,
+      "amountInEuro": 9.514607,
+      "paidOn": "2025-12-02T15:59:03.000+02:00",
+      "type": "DIVIDEND"
+    },
+    {
+      "ticker": "MHGVY_US_EQ",
+      "instrument": {
+        "ticker": "MHGVY_US_EQ",
+        "name": "Mowi",
+        "isin": "US6246781081",
+        "currency": "USD"
+      },
+      "reference": "1458dcd4-b3e4-4658-8511-d6beca855f86",
+      "quantity": 162.61052642,
+      "amount": 13.5,
+      "currency": "GBP",
+      "grossAmountPerShare": 0.146341,
+      "amountInEuro": 15.370952,
+      "paidOn": "2025-12-01T16:40:58.000+02:00",
+      "type": "DIVIDEND"
+    },
+    {
+      "ticker": "KBCSY_US_EQ",
+      "instrument": {
+        "ticker": "KBCSY_US_EQ",
+        "name": "KBC Group",
+        "isin": "US48241F1049",
+        "currency": "USD"
+      },
+      "reference": "9ca77063-4c90-43f9-8c11-997a32288a62",
+      "quantity": 63.96213295,
+      "amount": 19.69,
+      "currency": "GBP",
+      "grossAmountPerShare": 0.57595,
+      "amountInEuro": 22.331352,
+      "paidOn": "2025-11-24T13:49:09.000+02:00",
+      "type": "DIVIDEND"
+    },
+    {
+      "ticker": "YASKY_US_EQ",
+      "instrument": {
+        "ticker": "YASKY_US_EQ",
+        "name": "Yaskawa Electric",
+        "isin": "US9850871057",
+        "currency": "USD"
+      },
+      "reference": "dd7e3c30-a974-4bc2-89c9-236500f744dc",
+      "quantity": 74.24330193,
+      "amount": 21.16,
+      "currency": "GBP",
+      "grossAmountPerShare": 0.442112,
+      "amountInEuro": 23.992834,
+      "paidOn": "2025-11-19T12:22:13.000+02:00",
+      "type": "DIVIDEND"
+    },
+    {
+      "ticker": "LIFZF_US_EQ",
+      "instrument": {
+        "ticker": "LIFZF_US_EQ",
+        "name": "Labrador Iron Ore Royalty",
+        "isin": "CA5054401073",
+        "currency": "USD"
+      },
+      "reference": "997bc7d0-39de-4aef-92a2-5aa61986f8d7",
+      "quantity": 163.53922516,
+      "amount": 30.16,
+      "currency": "GBP",
+      "grossAmountPerShare": 0.2870387646,
+      "amountInEuro": 34.224502,
+      "paidOn": "2025-10-29T15:56:46.000+02:00",
+      "type": "DIVIDEND"
+    },
+    {
+      "ticker": "AETUF_US_EQ",
+      "instrument": {
+        "ticker": "AETUF_US_EQ",
+        "name": "ARC Resources",
+        "isin": "CA00208D4084",
+        "currency": "USD"
+      },
+      "reference": "07bf15f2-fa95-4eda-b67f-af4f6832cb45",
+      "quantity": 153.85466757,
+      "amount": 13.26,
+      "currency": "GBP",
+      "grossAmountPerShare": 0.135349808,
+      "amountInEuro": 15.2321,
+      "paidOn": "2025-10-15T16:19:07.000+03:00",
+      "type": "DIVIDEND"
+    },
+    {
+      "ticker": "JCYGY_US_EQ",
+      "instrument": {
+        "ticker": "JCYGY_US_EQ",
+        "name": "Jardine Cycle & Carriage",
+        "isin": "US47110M2089",
+        "currency": "USD"
+      },
+      "reference": "88f166af-f9f7-4d71-8518-f223ecfe968b",
+      "quantity": 4,
+      "amount": 1.68,
+      "currency": "GBP",
+      "grossAmountPerShare": 0.56,
+      "amountInEuro": 1.930857,
+      "paidOn": "2025-10-10T12:08:48.000+03:00",
+      "type": "DIVIDEND"
+    }
+  ],
+  "nextPagePath": "/api/v0/equity/history/dividends?limit=20&cursor=133750273"
+}

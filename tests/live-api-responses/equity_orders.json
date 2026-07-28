@@ -1,0 +1,24 @@
+[
+  {
+    "id": 52753330058,
+    "strategy": "QUANTITY",
+    "type": "LIMIT",
+    "ticker": "SPCX_US_EQ",
+    "quantity": -17.0592135,
+    "filledQuantity": 0,
+    "limitPrice": 600,
+    "status": "NEW",
+    "currency": "GBP",
+    "extendedHours": true,
+    "initiatedFrom": "IOS",
+    "side": "SELL",
+    "timeInForce": "GOOD_TILL_CANCEL",
+    "createdAt": "2026-06-16T14:19:25.000+03:00",
+    "instrument": {
+      "ticker": "SPCX_US_EQ",
+      "name": "SpaceX",
+      "isin": "US84615Q1031",
+      "currency": "USD"
+    }
+  }
+]
