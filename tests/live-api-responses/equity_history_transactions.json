@@ -1,0 +1,145 @@
+{
+  "items": [
+    {
+      "type": "FEE",
+      "amount": -6.75,
+      "currency": "GBP",
+      "reference": "9062a0cc-24a9-4bf3-a350-f21b0dd828b2",
+      "dateTime": "2025-12-05T11:15:06.148Z"
+    },
+    {
+      "type": "DEPOSIT",
+      "amount": 0.03,
+      "currency": "GBP",
+      "reference": "bcd7a4d8-13e2-4572-b4eb-986add3e0213",
+      "dateTime": "2025-06-27T12:55:54.064Z"
+    },
+    {
+      "type": "DEPOSIT",
+      "amount": 2.09,
+      "currency": "GBP",
+      "reference": "0ad3949c-5488-402f-a788-8ab97663692a",
+      "dateTime": "2025-06-13T12:56:56.764Z"
+    },
+    {
+      "type": "DEPOSIT",
+      "amount": 1000,
+      "currency": "GBP",
+      "reference": "69033b6b-94cb-4cda-92f6-7557b040dcc0",
+      "dateTime": "2025-05-27T11:12:58.610Z"
+    },
+    {
+      "type": "DEPOSIT",
+      "amount": 18457,
+      "currency": "GBP",
+      "reference": "bc0d8ba8-5843-4b1b-aded-0780fd355d84",
+      "dateTime": "2025-05-26T12:52:44.034Z"
+    },
+    {
+      "type": "DEPOSIT",
+      "amount": 543,
+      "currency": "GBP",
+      "reference": "3a2773c8-9d7c-4e8e-a0c7-ce926ca05484",
+      "dateTime": "2025-05-26T12:49:55.359Z"
+    },
+    {
+      "type": "DEPOSIT",
+      "amount": 10400,
+      "currency": "GBP",
+      "reference": "eb57d61a-fba7-49f9-bd5b-50b072a627ee",
+      "dateTime": "2025-04-05T21:58:34.807Z"
+    },
+    {
+      "type": "DEPOSIT",
+      "amount": 0.79,
+      "currency": "GBP",
+      "reference": "562bbb59-8a35-466a-9279-504d624c73c9",
+      "dateTime": "2024-12-10T14:04:35.000Z"
+    },
+    {
+      "type": "DEPOSIT",
+      "amount": 600,
+      "currency": "GBP",
+      "reference": "4ef3af69-1df1-4006-8760-a07d0051524c",
+      "dateTime": "2024-08-29T09:04:14.000Z"
+    },
+    {
+      "type": "DEPOSIT",
+      "amount": 5000,
+      "currency": "GBP",
+      "reference": "f0d7cfc8-101c-40ce-a81e-fc2fe1f48b84",
+      "dateTime": "2024-08-27T12:41:27.000Z"
+    },
+    {
+      "type": "DEPOSIT",
+      "amount": 0.01,
+      "currency": "GBP",
+      "reference": "60a1ade6-e784-4f84-a3b4-7c87e76b7ee7",
+      "dateTime": "2024-02-10T22:01:09.000Z"
+    },
+    {
+      "type": "DEPOSIT",
+      "amount": 0.02,
+      "currency": "GBP",
+      "reference": "30de1b8e-fd43-4ee0-b6ba-43bbe65ebde8",
+      "dateTime": "2024-02-09T22:01:04.000Z"
+    },
+    {
+      "type": "DEPOSIT",
+      "amount": 0.01,
+      "currency": "GBP",
+      "reference": "f8614ee3-546d-4b30-9bbf-9737ca9892e7",
+      "dateTime": "2024-02-08T22:00:50.000Z"
+    },
+    {
+      "type": "DEPOSIT",
+      "amount": 0.01,
+      "currency": "GBP",
+      "reference": "cdc10c6c-2c55-436f-88ba-1752cc8218a6",
+      "dateTime": "2024-01-22T22:00:57.000Z"
+    },
+    {
+      "type": "DEPOSIT",
+      "amount": 0,
+      "currency": "GBP",
+      "reference": "78d43eb9-1c68-48de-bed0-dd5972e3f356",
+      "dateTime": "2024-01-04T10:58:17.000Z"
+    },
+    {
+      "type": "DEPOSIT",
+      "amount": 0.01,
+      "currency": "GBP",
+      "reference": "8564060a-46b2-4e2d-a9ea-38e74e6ec5a6",
+      "dateTime": "2023-12-20T22:01:17.000Z"
+    },
+    {
+      "type": "DEPOSIT",
+      "amount": 0.01,
+      "currency": "GBP",
+      "reference": "85b8f381-62e6-44a7-9513-1f36bb19fca4",
+      "dateTime": "2023-12-09T22:00:54.000Z"
+    },
+    {
+      "type": "DEPOSIT",
+      "amount": 0.01,
+      "currency": "GBP",
+      "reference": "10597de3-1166-447b-a276-3defb57c40ae",
+      "dateTime": "2023-11-24T22:01:04.000Z"
+    },
+    {
+      "type": "DEPOSIT",
+      "amount": 0.02,
+      "currency": "GBP",
+      "reference": "edb59373-dc79-4de4-8b0c-c5b03c85ff25",
+      "dateTime": "2023-11-23T22:01:05.000Z"
+    },
+    {
+      "type": "DEPOSIT",
+      "amount": 0.02,
+      "currency": "GBP",
+      "reference": "7f872498-21df-44f0-93f5-2f65a4ddd2f0",
+      "dateTime": "2023-11-22T22:01:04.000Z"
+    }
+  ],
+  "nextPagePath": "limit=20&cursor=ffcabf6d-139b-4f8c-8a8a-892b089e83f5&time=2023-11-21T22:00:53Z"
+}
